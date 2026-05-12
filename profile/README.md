@@ -4,7 +4,7 @@
 
 </div>
 
-**Cactus AI** is a full-featured voice assistant designed for fast and intuitive interaction with your computer using voice commands.
+**Cactus - AI Voice Assistant** is a full-featured voice assistant designed for fast and intuitive interaction with your computer using voice commands.
 
 The project combines speech recognition, voice synthesis, and artificial intelligence to help users perform everyday tasks, control their system, search for information, and get answers to any questions.
 
