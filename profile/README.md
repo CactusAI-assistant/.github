@@ -15,8 +15,6 @@ The main goal of Cactus is to make AI simple, accessible, and genuinely useful i
 ## 🌐 Creater Socials
 
 * GitHub - Creator: https://github.com/muhammad-mirzoev
-* Portfolio: https://muhammad-mirzoev.github.io/WEB_Resume/
-* CV: https://muhammad-mirzoev.github.io/web-cv/
 
 ---
 
